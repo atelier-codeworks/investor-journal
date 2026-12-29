@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr" class="poradnik-pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Import et export – Guide – Journal de l&#x27;investisseur</title>
+<meta name="description" content="Chargez des dépenses depuis Excel ou CSV à partir d&#x27;un modèle, et exportez un rapport en PDF ou CSV.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F6F3EC">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0E121A">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../../styl.css">
+<link rel="alternate" hreflang="pl" href="https://atelier-codeworks.github.io/investor-journal/pl/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="en" href="https://atelier-codeworks.github.io/investor-journal/en/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="de" href="https://atelier-codeworks.github.io/investor-journal/de/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="it" href="https://atelier-codeworks.github.io/investor-journal/it/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="es" href="https://atelier-codeworks.github.io/investor-journal/es/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="fr" href="https://atelier-codeworks.github.io/investor-journal/fr/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="uk" href="https://atelier-codeworks.github.io/investor-journal/uk/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="x-default" href="https://atelier-codeworks.github.io/investor-journal/">
+<link rel="canonical" href="https://atelier-codeworks.github.io/investor-journal/fr/poradnik/import-i-eksport/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Journal de l&#x27;investisseur">
+<meta property="og:title" content="Import et export – Guide – Journal de l&#x27;investisseur">
+<meta property="og:description" content="Chargez des dépenses depuis Excel ou CSV à partir d&#x27;un modèle, et exportez un rapport en PDF ou CSV.">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://atelier-codeworks.github.io/investor-journal/fr/poradnik/import-i-eksport/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Import et export – Guide – Journal de l&#x27;investisseur">
+<meta name="twitter:description" content="Chargez des dépenses depuis Excel ou CSV à partir d&#x27;un modèle, et exportez un rapport en PDF ou CSV.">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="ik-etapy" viewBox="0 0 24 24"><path d="M4 20v-5h5v-5h5V5h6v15z"/></symbol><symbol id="ik-wydatki" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></symbol><symbol id="ik-ocr" viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M7.5 12h9"/></symbol><symbol id="ik-analiza" viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20v-7M12 20V6M17 20v-10"/></symbol><symbol id="ik-kopia" viewBox="0 0 24 24"><path d="M4 15v4h16v-4"/><path d="M12 4v11M8 11l4 4 4-4"/></symbol><symbol id="ik-sync" viewBox="0 0 24 24"><path d="M19 9a7.5 7.5 0 0 0-13-2.5L4 9M4 4v5h5M5 15a7.5 7.5 0 0 0 13 2.5L20 15M20 20v-5h-5"/></symbol><symbol id="ik-jezyki" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3.2 3.2 14.8 0 18M12 3c-3.2 3.2-3.2 14.8 0 18"/></symbol><symbol id="ik-prywatnosc" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol><symbol id="ik-sprzedaz" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></symbol><symbol id="ik-kontakty" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></symbol><symbol id="ik-ptaszek" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol><symbol id="ik-pobierz" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19h14"/></symbol><symbol id="ik-zegar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="ik-strzalka" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol><symbol id="ik-ostrzezenie" viewBox="0 0 24 24"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4.5M12 17.5v.1"/></symbol><symbol id="ik-zarowka" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol><symbol id="ik-wiadomosc" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol><symbol id="ik-iskra" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></symbol><symbol id="ik-telefon" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol><symbol id="ik-krzyzyk" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol><symbol id="ik-pol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><path d="M12 4.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></symbol><symbol id="ik-kroki" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><path d="M6 8v8M11 6h9M11 18h9M11 12h6"/></symbol><symbol id="ik-tabela" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M10 10v9.5"/></symbol><symbol id="ik-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol></defs></svg>
+<div class="postep" aria-hidden="true"><i></i></div>
+<a class="pomin" href="#tresc">Aller au contenu</a>
+<header class="naglowek">
+<div class="wnetrze naglowek-wiersz">
+<a class="marka" href="../../"><img class="ikona-app" src="../../../ikona-96.png" width="40" height="40" alt="" decoding="async"><span>Journal de l&#x27;investisseur</span></a>
+<nav class="glowna" aria-label="Journal de l&#x27;investisseur">
+<ul>
+<li><a href="../../">Page d&#x27;accueil</a></li><li><a href="../" aria-current="true">Guide</a></li>
+</ul>
+</nav>
+<div class="nag-prawa">
+<span class="cta cta-wkrotce cta-mini"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ik-zegar"/></svg><span>Bientôt sur l&#x27;App Store</span></span>
+<details class="jezyk">
+<summary><span class="sr">Langue: </span>Français</summary>
+<nav aria-label="Langue">
+<ul>
+<li><a href="../../../pl/poradnik/import-i-eksport/" lang="pl" hreflang="pl">Polski</a></li>
+<li><a href="../../../en/poradnik/import-i-eksport/" lang="en" hreflang="en">English</a></li>
+<li><a href="../../../de/poradnik/import-i-eksport/" lang="de" hreflang="de">Deutsch</a></li>
+<li><a href="../../../it/poradnik/import-i-eksport/" lang="it" hreflang="it">Italiano</a></li>
+<li><a href="../../../es/poradnik/import-i-eksport/" lang="es" hreflang="es">Español</a></li>
+<li><a href="./" lang="fr" hreflang="fr" aria-current="true">Français</a></li>
+<li><a href="../../../uk/poradnik/import-i-eksport/" lang="uk" hreflang="uk">Українська</a></li>
+</ul>
+</nav>
+</details>
+</div>
+</div>
+</header>
+
+<main id="tresc" tabindex="-1">
+<div class="wnetrze">
+<nav class="okruszki" aria-label="Guide"><ol><li><a href="../../">Page d&#x27;accueil</a></li><li><a href="../">Guide</a></li><li><a href="./" aria-current="page">Import et export</a></li></ol></nav>
+<header class="wstep-blok rys rys-import-i-eksport">
+<h1>Import et export</h1>
+<p class="lead">Vous avez déjà une liste de dépenses dans un tableur ? Vous pouvez la charger dans l&#x27;application. Il vous faut un rapport pour votre banque ou votre comptable ? Vous pouvez exporter les dépenses en PDF ou en CSV.</p>
+</header>
+<details class="toc toc-waski"><summary>Sur cette page</summary><ol><li><a href="#s1">Importer des dépenses pas à pas</a></li><li><a href="#s2">Les colonnes du modèle</a></li><li><a href="#s3">Récapitulatif et avertissements</a></li><li><a href="#s4">Exporter les dépenses</a></li><li><a href="#s5">Contenu des fichiers</a></li></ol></details>
+<div class="boczny"><nav class="toc" aria-label="Sur cette page"><p class="toc-t" aria-hidden="true">Sur cette page</p><ol><li><a href="#s1">Importer des dépenses pas à pas</a></li><li><a href="#s2">Les colonnes du modèle</a></li><li><a href="#s3">Récapitulatif et avertissements</a></li><li><a href="#s4">Exporter les dépenses</a></li><li><a href="#s5">Contenu des fichiers</a></li></ol></nav></div>
+<article class="tresc">
+<section aria-labelledby="s1">
+<h2 id="s1" class="odslon">Importer des dépenses pas à pas</h2>
+<div class="sek-uklad"><div class="sek-tekst"><p>L&#x27;import se trouve dans les <strong>Réglages</strong>, carte <strong>Import des dépenses</strong>. Les fichiers Excel (.xlsx) et CSV sont pris en charge.</p>
+<ol class="kroki"><li class="odslon">Téléchargez le modèle avec le bouton <strong>Modèle Excel</strong> (fichier .xlsx) ou <strong>Modèle CSV</strong> (points-virgules, UTF-8).</li><li class="odslon">Remplissez la feuille <strong>Dépenses</strong> : une dépense par ligne. Ne modifiez pas les en-têtes de la première ligne.</li><li class="odslon">Choisissez <strong>Charger depuis un fichier</strong> et indiquez le fichier.</li><li class="odslon">Dans la fenêtre <strong>Dépenses depuis un fichier</strong>, vérifiez le récapitulatif. Rien n&#x27;est enregistré tant que vous n&#x27;avez pas choisi <strong>Importer</strong>.</li><li class="odslon">Après l&#x27;enregistrement, vous retrouvez les nouvelles dépenses dans l&#x27;onglet Dépenses.</li></ol></div>
+<div class="zrzuty"><figure class="fig-zrzut odslon"><div class="rama telefon-rama"><div class="rama-ekran"><img src="../../../obrazy/poradnik/import-i-eksport-1-fr.jpg" width="520" height="1130" alt="Carte d&#x27;import des dépenses (iPhone)" loading="lazy" decoding="async"></div><i class="wyspa"></i></div><figcaption aria-hidden="true">Carte d&#x27;import des dépenses</figcaption></figure></div></div>
+<figure class="fig-ipad odslon"><p class="urz-etykieta" aria-hidden="true">iPad / Mac</p><div class="ipad-scroll" role="group" tabindex="0" aria-label="Carte d&#x27;import des dépenses"><div class="rama ipad-rama"><div class="rama-ekran" style="aspect-ratio:1100/825"><img src="../../../obrazy/poradnik/ipad-import-i-eksport-1-fr.jpg" width="1100" height="825" alt="Carte d&#x27;import des dépenses (iPad / Mac)" loading="lazy" decoding="async"></div></div></div><figcaption aria-hidden="true">Carte d&#x27;import des dépenses</figcaption></figure>
+</section>
+<section aria-labelledby="s2">
+<h2 id="s2" class="odslon">Les colonnes du modèle</h2>
+<div class="sek-tekst"><p>Deux colonnes sont obligatoires : <strong>Titre</strong> et <strong>Montant</strong>. Les autres sont Date, Fournisseur, Numéro de document, Type de document, Catégorie, Statut, Étape, Échéance de paiement, Qui a payé et Note.</p>
+<p>L&#x27;application reconnaît les colonnes d&#x27;après le nom des en-têtes, il n&#x27;y a donc pas d&#x27;écran de correspondance distinct. C&#x27;est pourquoi il ne faut pas modifier les en-têtes. Les en-têtes dans les autres langues de l&#x27;application sont également reconnus.</p>
+<p>La date se présente par exemple ainsi : 10.12.2026. Un champ vide signifie une dépense sans date. Dans la colonne Étape, saisissez le nom de l&#x27;étape ou son numéro. Dans la colonne Qui a payé, saisissez un prénom ou une répartition, par exemple <code>Anna=1000; Piotr=10000</code>. La somme doit être égale au montant.</p>
+<p>Les lignes dont le titre contient « (exemple) » sont ignorées. La colonne facultative « Document (fichier PDF) » permet de joindre des tickets : dans la fenêtre d&#x27;import, vous indiquez le dossier contenant les fichiers (bouton <strong>Choisir le dossier des documents…</strong>).</p></div>
+</section>
+<section aria-labelledby="s3">
+<h2 id="s3" class="odslon">Récapitulatif et avertissements</h2>
+<div class="sek-tekst"><p>Avant l&#x27;enregistrement, vous voyez combien de dépenses seront ajoutées et pour quel montant. La fenêtre affiche aussi :</p>
+<p><strong>Ignorées (déjà dans l&#x27;app)</strong> : une dépense de même titre, de même montant, de même date et de même numéro de document ne sera pas ajoutée une seconde fois. Les <strong>Lignes avec erreurs</strong> ne seront pas importées (par exemple titre manquant, montant ou date incorrects). Les <strong>Remarques</strong> concernent par exemple une catégorie inconnue (« Autres » est alors appliquée) ou un statut inconnu (« Payé » est alors appliqué). Les étapes inconnues et les nouvelles personnes sont également signalées.</p>
+<p>Les photos et les pièces jointes ne sont pas importées. Vous joignez les documents de la colonne « Document » à partir du dossier. Les fichiers de plus de 25 Mo sont ignorés.</p></div>
+</section>
+<section aria-labelledby="s4">
+<h2 id="s4" class="odslon">Exporter les dépenses</h2>
+<div class="sek-tekst"><p>La fenêtre <strong>Export des dépenses</strong> (titre « Rapport ») permet de choisir la période et le format.</p>
+<ol class="kroki"><li class="odslon">Dans le champ <strong>Période</strong>, choisissez : <strong>Tout</strong>, <strong>1 mois</strong>, <strong>3 mois</strong>, <strong>Année</strong> ou <strong>Personnalisé</strong> (réglez alors <strong>Du</strong> et <strong>Au</strong>).</li><li class="odslon">Dans le champ <strong>Format</strong>, choisissez <strong>PDF</strong> ou <strong>CSV (Excel)</strong>.</li><li class="odslon">Vérifiez le nombre d&#x27;entrées et le total, puis choisissez <strong>Exporter</strong> et indiquez l&#x27;emplacement d&#x27;enregistrement.</li></ol></div>
+</section>
+<section aria-labelledby="s5">
+<h2 id="s5" class="odslon">Contenu des fichiers</h2>
+<div class="sek-tekst"><p>Le <strong>PDF</strong> est un rapport lisible au format A4 paysage, à imprimer ou à envoyer à votre banque. La première page contient un récapitulatif (notamment Total, Payé, À payer, Hors devis), suivi du tableau des dépenses.</p>
+<p>Le <strong>CSV</strong> est un fichier pour Excel ou pour le comptable, avec tous les champs, y compris les numéros de document et les notes. Il utilise des points-virgules et l&#x27;encodage UTF-8.</p>
+<p>L&#x27;export porte sur les dépenses datées de la période choisie. Avec l&#x27;option <strong>Tout</strong>, toutes les dépenses y figurent.</p>
+<aside class="wskazowka odslon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ik-zarowka"/></svg><div><p class="wl">Conseil</p><p>Vous faites la sauvegarde complète de vos données (photos comprises) dans les Réglages, carte Sauvegarde. Ce n&#x27;est pas un export vers Excel.</p></div></aside></div>
+</section>
+</article>
+<aside class="zglos"><a href="../zglos-problem/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ik-wiadomosc"/></svg><span><strong>Vous n&#x27;avez pas trouvé de réponse ? Signalez un problème</strong><span>Comment signaler une anomalie, ce que contient le journal de diagnostic, et pourquoi rien n&#x27;est envoyé automatiquement.</span></span></a></aside>
+<nav class="przejscia" aria-label="Guide">
+<a class="poprz" rel="prev" href="../kontakty/"><span class="et"><span aria-hidden="true">&larr; </span>Page précédente</span><span class="cel">Contacts</span></a>
+<a class="nast" rel="next" href="../kopia-zapasowa/"><span class="et">Page suivante<span aria-hidden="true"> &rarr;</span></span><span class="cel">Sauvegarde et chiffrement</span></a>
+</nav>
+</div>
+</main>
+<footer class="stopka">
+<div class="wnetrze stopka-siatka">
+<div class="st-marka">
+<a class="marka" href="../../"><img class="ikona-app" src="../../../ikona-96.png" width="40" height="40" alt="" decoding="async"><span>Journal de l&#x27;investisseur</span></a>
+<p class="st-copy">&copy; 2026 Journal de l&#x27;investisseur</p>
+<p class="st-opis">Journal de l&#x27;investisseur – le guide pour les particuliers qui construisent leur maison.</p>
+
+</div>
+<nav aria-labelledby="st-n"><p class="st-h" id="st-n">Navigation</p><ul><li><a href="../../#funkcje">Fonctionnalités</a></li><li><a href="../../#jak">Comment ça marche</a></li><li><a href="../../#prywatnosc">Confidentialité</a></li><li><a href="../../#faq">FAQ</a></li></ul></nav>
+<nav aria-labelledby="st-p"><p class="st-h" id="st-p">Guide</p><ul><li><a href="../">Sommaire</a></li><li><a href="../pierwsze-kroki/">Premiers pas</a></li><li><a href="../wydatki/">Dépenses</a></li><li><a href="../analiza/">Analyse des coûts</a></li><li><a href="../kopia-zapasowa/">Sauvegarde et chiffrement</a></li><li><a href="../pytania/">Questions fréquentes</a></li></ul></nav>
+<nav aria-labelledby="st-j"><p class="st-h" id="st-j">Langues</p><ul><li><a href="../../../pl/poradnik/import-i-eksport/" lang="pl" hreflang="pl">Polski</a></li><li><a href="../../../en/poradnik/import-i-eksport/" lang="en" hreflang="en">English</a></li><li><a href="../../../de/poradnik/import-i-eksport/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../../../it/poradnik/import-i-eksport/" lang="it" hreflang="it">Italiano</a></li><li><a href="../../../es/poradnik/import-i-eksport/" lang="es" hreflang="es">Español</a></li><li><a href="./" lang="fr" hreflang="fr" aria-current="true">Français</a></li><li><a href="../../../uk/poradnik/import-i-eksport/" lang="uk" hreflang="uk">Українська</a></li></ul></nav>
+</div>
+</footer>
+<script>
+(function () {
+  var d = document, w = window, rm = w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var el = d.querySelectorAll('.odslon'), gr = new Map(), h = d.querySelector('.herol'), u = h && h.querySelector('.urzadzenia');
+  var vis = false, cz = false, ost = -1, maks = 0, wh = 0, kt = 0;
+  var bar = d.querySelector('.postep i'), pk = d.querySelector('.pasek-cta'), kon = d.getElementById('pobierz');
+  el.forEach(function (e) { var n = gr.get(e.parentNode) || 0; gr.set(e.parentNode, n + 1); e.style.setProperty('--i', n % 5); });
+  function wym() {
+    wh = w.innerHeight; maks = d.documentElement.scrollHeight - wh;
+    kt = kon ? kon.getBoundingClientRect().top + w.scrollY : 0;
+  }
+  function akt() {
+    cz = false;
+    var y = w.scrollY;
+    if (bar && !rm) bar.style.transform = 'scaleX(' + (maks > 0 ? Math.min(1, y / maks) : 0) + ')';
+    if (u && vis && !rm) { var p = Math.min(Math.round(y), 600); if (p !== ost) { ost = p; u.style.setProperty('--p', p); } }
+    if (pk) pk.classList.toggle('widoczny', y > wh * 0.8 && !(kon && kt - y < wh));
+  }
+  if ('IntersectionObserver' in w) {
+    var io = new IntersectionObserver(function (l) {
+      l.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var t = e.target; t.classList.add('jest'); io.unobserve(t);
+        setTimeout(function () { t.style.setProperty('--i', 0); }, 1800);
+      });
+    }, { rootMargin: '0px 0px -6% 0px' });
+    el.forEach(function (e) { io.observe(e); });
+    if (h) new IntersectionObserver(function (l) { vis = l[0].isIntersecting; h.classList.toggle('vis', vis); akt(); }).observe(h);
+    var ln = d.querySelectorAll('.toc a[href^="#s"]');
+    if (ln.length) {
+      var sp = new IntersectionObserver(function (l) {
+        l.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          ln.forEach(function (a) {
+            var on = a.getAttribute('href') === '#' + e.target.id;
+            a.classList.toggle('akt', on);
+            if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+          });
+        });
+      }, { rootMargin: '-15% 0px -75% 0px' });
+      d.querySelectorAll('.tresc h2[id]').forEach(function (e) { sp.observe(e); });
+    }
+  } else { el.forEach(function (e) { e.classList.add('jest'); }); }
+  var jz = d.querySelector('details.jezyk');
+  if (jz) {
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && jz.open) { jz.open = false; jz.querySelector('summary').focus(); } });
+    d.addEventListener('click', function (e) { if (jz.open && !jz.contains(e.target)) jz.open = false; });
+  }
+  w.addEventListener('scroll', function () { if (!cz) { cz = true; requestAnimationFrame(akt); } }, { passive: true });
+  w.addEventListener('resize', function () { wym(); akt(); });
+  w.addEventListener('load', function () { wym(); akt(); });
+  wym(); akt();
+  var kr = d.querySelectorAll('.hist .krok'), st = d.querySelectorAll('.stage-i'), kp = d.querySelectorAll('.kropki li');
+  if (kr.length && 'IntersectionObserver' in w) {
+    var us = function (i) {
+      kr.forEach(function (k, j) { k.classList.toggle('akt', i === j); });
+      st.forEach(function (x, j) { x.classList.toggle('on', i === j); });
+      kp.forEach(function (x, j) { x.classList.toggle('on', i === j); });
+    };
+    us(0);
+    var so = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) us(Number(e.target.getAttribute('data-i'))); });
+    }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+    kr.forEach(function (k) { so.observe(k); });
+  }
+})();
+</script>
+</body>
+</html>

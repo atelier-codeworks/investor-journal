@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="uk" class="poradnik-pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Імпорт та експорт – Посібник – Щоденник інвестора</title>
+<meta name="description" content="Завантажте витрати з Excel або CSV за шаблоном і експортуйте звіт у PDF або CSV.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F6F3EC">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0E121A">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../../styl.css">
+<link rel="alternate" hreflang="pl" href="https://atelier-codeworks.github.io/investor-journal/pl/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="en" href="https://atelier-codeworks.github.io/investor-journal/en/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="de" href="https://atelier-codeworks.github.io/investor-journal/de/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="it" href="https://atelier-codeworks.github.io/investor-journal/it/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="es" href="https://atelier-codeworks.github.io/investor-journal/es/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="fr" href="https://atelier-codeworks.github.io/investor-journal/fr/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="uk" href="https://atelier-codeworks.github.io/investor-journal/uk/poradnik/import-i-eksport/">
+<link rel="alternate" hreflang="x-default" href="https://atelier-codeworks.github.io/investor-journal/">
+<link rel="canonical" href="https://atelier-codeworks.github.io/investor-journal/uk/poradnik/import-i-eksport/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Щоденник інвестора">
+<meta property="og:title" content="Імпорт та експорт – Посібник – Щоденник інвестора">
+<meta property="og:description" content="Завантажте витрати з Excel або CSV за шаблоном і експортуйте звіт у PDF або CSV.">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:url" content="https://atelier-codeworks.github.io/investor-journal/uk/poradnik/import-i-eksport/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Імпорт та експорт – Посібник – Щоденник інвестора">
+<meta name="twitter:description" content="Завантажте витрати з Excel або CSV за шаблоном і експортуйте звіт у PDF або CSV.">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="ik-etapy" viewBox="0 0 24 24"><path d="M4 20v-5h5v-5h5V5h6v15z"/></symbol><symbol id="ik-wydatki" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></symbol><symbol id="ik-ocr" viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M7.5 12h9"/></symbol><symbol id="ik-analiza" viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20v-7M12 20V6M17 20v-10"/></symbol><symbol id="ik-kopia" viewBox="0 0 24 24"><path d="M4 15v4h16v-4"/><path d="M12 4v11M8 11l4 4 4-4"/></symbol><symbol id="ik-sync" viewBox="0 0 24 24"><path d="M19 9a7.5 7.5 0 0 0-13-2.5L4 9M4 4v5h5M5 15a7.5 7.5 0 0 0 13 2.5L20 15M20 20v-5h-5"/></symbol><symbol id="ik-jezyki" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3.2 3.2 14.8 0 18M12 3c-3.2 3.2-3.2 14.8 0 18"/></symbol><symbol id="ik-prywatnosc" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol><symbol id="ik-sprzedaz" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></symbol><symbol id="ik-kontakty" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></symbol><symbol id="ik-ptaszek" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol><symbol id="ik-pobierz" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19h14"/></symbol><symbol id="ik-zegar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="ik-strzalka" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol><symbol id="ik-ostrzezenie" viewBox="0 0 24 24"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4.5M12 17.5v.1"/></symbol><symbol id="ik-zarowka" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol><symbol id="ik-wiadomosc" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol><symbol id="ik-iskra" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></symbol><symbol id="ik-telefon" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol><symbol id="ik-krzyzyk" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol><symbol id="ik-pol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><path d="M12 4.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></symbol><symbol id="ik-kroki" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><path d="M6 8v8M11 6h9M11 18h9M11 12h6"/></symbol><symbol id="ik-tabela" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M10 10v9.5"/></symbol><symbol id="ik-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol></defs></svg>
+<div class="postep" aria-hidden="true"><i></i></div>
+<a class="pomin" href="#tresc">Перейти до вмісту</a>
+<header class="naglowek">
+<div class="wnetrze naglowek-wiersz">
+<a class="marka" href="../../"><img class="ikona-app" src="../../../ikona-96.png" width="40" height="40" alt="" decoding="async"><span>Щоденник інвестора</span></a>
+<nav class="glowna" aria-label="Щоденник інвестора">
+<ul>
+<li><a href="../../">Головна</a></li><li><a href="../" aria-current="true">Посібник</a></li>
+</ul>
+</nav>
+<div class="nag-prawa">
+<span class="cta cta-wkrotce cta-mini"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ik-zegar"/></svg><span>Незабаром в App Store</span></span>
+<details class="jezyk">
+<summary><span class="sr">Мова: </span>Українська</summary>
+<nav aria-label="Мова">
+<ul>
+<li><a href="../../../pl/poradnik/import-i-eksport/" lang="pl" hreflang="pl">Polski</a></li>
+<li><a href="../../../en/poradnik/import-i-eksport/" lang="en" hreflang="en">English</a></li>
+<li><a href="../../../de/poradnik/import-i-eksport/" lang="de" hreflang="de">Deutsch</a></li>
+<li><a href="../../../it/poradnik/import-i-eksport/" lang="it" hreflang="it">Italiano</a></li>
+<li><a href="../../../es/poradnik/import-i-eksport/" lang="es" hreflang="es">Español</a></li>
+<li><a href="../../../fr/poradnik/import-i-eksport/" lang="fr" hreflang="fr">Français</a></li>
+<li><a href="./" lang="uk" hreflang="uk" aria-current="true">Українська</a></li>
+</ul>
+</nav>
+</details>
+</div>
+</div>
+</header>
+
+<main id="tresc" tabindex="-1">
+<div class="wnetrze">
+<nav class="okruszki" aria-label="Посібник"><ol><li><a href="../../">Головна</a></li><li><a href="../">Посібник</a></li><li><a href="./" aria-current="page">Імпорт та експорт</a></li></ol></nav>
+<header class="wstep-blok rys rys-import-i-eksport">
+<h1>Імпорт та експорт</h1>
+<p class="lead">Уже маєте список витрат в електронній таблиці? Ви можете завантажити його до застосунку. Потрібен звіт для банку чи бухгалтера? Експортуйте витрати в PDF або CSV.</p>
+</header>
+<details class="toc toc-waski"><summary>На цій сторінці</summary><ol><li><a href="#s1">Імпорт витрат крок за кроком</a></li><li><a href="#s2">Колонки шаблону</a></li><li><a href="#s3">Підсумок і попередження</a></li><li><a href="#s4">Експорт витрат</a></li><li><a href="#s5">Що містять файли</a></li></ol></details>
+<div class="boczny"><nav class="toc" aria-label="На цій сторінці"><p class="toc-t" aria-hidden="true">На цій сторінці</p><ol><li><a href="#s1">Імпорт витрат крок за кроком</a></li><li><a href="#s2">Колонки шаблону</a></li><li><a href="#s3">Підсумок і попередження</a></li><li><a href="#s4">Експорт витрат</a></li><li><a href="#s5">Що містять файли</a></li></ol></nav></div>
+<article class="tresc">
+<section aria-labelledby="s1">
+<h2 id="s1" class="odslon">Імпорт витрат крок за кроком</h2>
+<div class="sek-uklad"><div class="sek-tekst"><p>Імпорт ви знайдете в <strong>Налаштуваннях</strong>, у картці <strong>Імпорт витрат</strong>. Підтримуються файли Excel (.xlsx) і CSV.</p>
+<ol class="kroki"><li class="odslon">Завантажте шаблон кнопкою <strong>Шаблон Excel</strong> (файл .xlsx) або <strong>Шаблон CSV</strong> (крапки з комою, UTF-8).</li><li class="odslon">Заповніть аркуш <strong>Витрати</strong>: одна витрата в рядку. Не змінюйте заголовки в першому рядку.</li><li class="odslon">Оберіть <strong>Завантажити з файлу</strong> і вкажіть файл.</li><li class="odslon">У вікні <strong>Витрати з файлу</strong> перевірте підсумок. Нічого не збережеться, доки ви не оберете <strong>Імпортувати</strong>.</li><li class="odslon">Після збереження нові витрати ви знайдете у вкладці Витрати.</li></ol></div>
+<div class="zrzuty"><figure class="fig-zrzut odslon"><div class="rama telefon-rama"><div class="rama-ekran"><img src="../../../obrazy/poradnik/import-i-eksport-1-uk.jpg" width="520" height="1130" alt="Картка імпорту витрат (iPhone)" loading="lazy" decoding="async"></div><i class="wyspa"></i></div><figcaption aria-hidden="true">Картка імпорту витрат</figcaption></figure></div></div>
+<figure class="fig-ipad odslon"><p class="urz-etykieta" aria-hidden="true">iPad / Mac</p><div class="ipad-scroll" role="group" tabindex="0" aria-label="Картка імпорту витрат"><div class="rama ipad-rama"><div class="rama-ekran" style="aspect-ratio:1100/825"><img src="../../../obrazy/poradnik/ipad-import-i-eksport-1-uk.jpg" width="1100" height="825" alt="Картка імпорту витрат (iPad / Mac)" loading="lazy" decoding="async"></div></div></div><figcaption aria-hidden="true">Картка імпорту витрат</figcaption></figure>
+</section>
+<section aria-labelledby="s2">
+<h2 id="s2" class="odslon">Колонки шаблону</h2>
+<div class="sek-tekst"><p>Обов’язкові дві колонки: <strong>Назва</strong> і <strong>Сума</strong>. Решта – Дата, Постачальник, Номер документа, Тип документа, Категорія, Статус, Етап, Термін оплати, Хто оплатив і Нотатка.</p>
+<p>Застосунок розпізнає колонки за назвами заголовків, тому окремого екрана зіставлення немає. Через це не змінюйте заголовки. Розпізнаються також заголовки іншими мовами застосунку.</p>
+<p>Дата виглядає, наприклад, так: 10.12.2026. Порожнє поле означає витрату без дати. У колонці Етап впишіть назву етапу або його номер. У колонці Хто оплатив впишіть ім’я або розподіл, наприклад <code>Anna=1000; Piotr=10000</code>. Сума має дорівнювати загальній сумі.</p>
+<p>Рядки з «(приклад)» у назві пропускаються. Необов’язкова колонка «Документ (файл PDF)» дає змогу додати чеки: у вікні імпорту ви вкажете папку з файлами (кнопка <strong>Вибрати папку з документами…</strong>).</p></div>
+</section>
+<section aria-labelledby="s3">
+<h2 id="s3" class="odslon">Підсумок і попередження</h2>
+<div class="sek-tekst"><p>Перед збереженням ви побачите, скільки витрат буде додано й на яку суму. Вікно показує також:</p>
+<p><strong>Пропущено (вже в застосунку)</strong>: витрату з такою самою назвою, сумою, датою й номером документа не буде додано вдруге. <strong>Рядки з помилками</strong> не буде імпортовано (наприклад, немає назви, хибна сума, хибна дата). <strong>Зауваження</strong> стосуються, наприклад, невідомої категорії (встановлюється «Інше») або статусу (встановлюється «Сплачено»). Невідомі етапи й нові особи також перелічено.</p>
+<p>Фото й вкладення не імпортуються. Документи з колонки «Документ» ви додаєте з папки. Файли, більші за 25 МБ, пропускаються.</p></div>
+</section>
+<section aria-labelledby="s4">
+<h2 id="s4" class="odslon">Експорт витрат</h2>
+<div class="sek-tekst"><p>Вікно <strong>Експорт витрат</strong> (заголовок «Звіт») дає змогу обрати період і формат.</p>
+<ol class="kroki"><li class="odslon">У полі <strong>Період</strong> оберіть: <strong>Усе</strong>, <strong>1 міс</strong>, <strong>3 міс</strong>, <strong>Рік</strong> або <strong>Власний</strong> (тоді встановіть <strong>Від</strong> і <strong>До</strong>).</li><li class="odslon">У полі <strong>Формат</strong> оберіть <strong>PDF</strong> або <strong>CSV (Excel)</strong>.</li><li class="odslon">Перевірте кількість записів і суму, а потім оберіть <strong>Експортувати</strong> та вкажіть місце збереження.</li></ol></div>
+</section>
+<section aria-labelledby="s5">
+<h2 id="s5" class="odslon">Що містять файли</h2>
+<div class="sek-tekst"><p><strong>PDF</strong> – це зручний для читання звіт формату A4 в альбомній орієнтації, для друку або надсилання до банку. Перша сторінка має підсумок (зокрема Разом, Сплачено, До сплати, Понад кошторис), далі йде таблиця витрат.</p>
+<p><strong>CSV</strong> – це файл для Excel або бухгалтера з усіма полями, зокрема номерами документів і нотатками. Він використовує крапки з комою та кодування UTF-8.</p>
+<p>Експорт охоплює витрати з датою в обраному періоді. За опції <strong>Усе</strong> до нього потрапляють усі витрати.</p>
+<aside class="wskazowka odslon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ik-zarowka"/></svg><div><p class="wl">Порада</p><p>Повну резервну копію даних (разом із фото) робіть у Налаштуваннях, у картці Резервна копія. Це не експорт до Excel.</p></div></aside></div>
+</section>
+</article>
+<aside class="zglos"><a href="../zglos-problem/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#ik-wiadomosc"/></svg><span><strong>Не знайшли відповіді? Повідомте про проблему</strong><span>Як повідомити про несправність, що містить журнал діагностики й чому нічого не надсилається саме.</span></span></a></aside>
+<nav class="przejscia" aria-label="Посібник">
+<a class="poprz" rel="prev" href="../kontakty/"><span class="et"><span aria-hidden="true">&larr; </span>Попередня сторінка</span><span class="cel">Контакти</span></a>
+<a class="nast" rel="next" href="../kopia-zapasowa/"><span class="et">Наступна сторінка<span aria-hidden="true"> &rarr;</span></span><span class="cel">Резервна копія та шифрування</span></a>
+</nav>
+</div>
+</main>
+<footer class="stopka">
+<div class="wnetrze stopka-siatka">
+<div class="st-marka">
+<a class="marka" href="../../"><img class="ikona-app" src="../../../ikona-96.png" width="40" height="40" alt="" decoding="async"><span>Щоденник інвестора</span></a>
+<p class="st-copy">&copy; 2026 Щоденник інвестора</p>
+<p class="st-opis">Щоденник інвестора – посібник для тих, хто будує власний дім.</p>
+
+</div>
+<nav aria-labelledby="st-n"><p class="st-h" id="st-n">Навігація</p><ul><li><a href="../../#funkcje">Функції</a></li><li><a href="../../#jak">Як це працює</a></li><li><a href="../../#prywatnosc">Приватність</a></li><li><a href="../../#faq">FAQ</a></li></ul></nav>
+<nav aria-labelledby="st-p"><p class="st-h" id="st-p">Посібник</p><ul><li><a href="../">Зміст</a></li><li><a href="../pierwsze-kroki/">Перші кроки</a></li><li><a href="../wydatki/">Витрати</a></li><li><a href="../analiza/">Аналіз витрат</a></li><li><a href="../kopia-zapasowa/">Резервна копія та шифрування</a></li><li><a href="../pytania/">Поширені запитання</a></li></ul></nav>
+<nav aria-labelledby="st-j"><p class="st-h" id="st-j">Мови</p><ul><li><a href="../../../pl/poradnik/import-i-eksport/" lang="pl" hreflang="pl">Polski</a></li><li><a href="../../../en/poradnik/import-i-eksport/" lang="en" hreflang="en">English</a></li><li><a href="../../../de/poradnik/import-i-eksport/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../../../it/poradnik/import-i-eksport/" lang="it" hreflang="it">Italiano</a></li><li><a href="../../../es/poradnik/import-i-eksport/" lang="es" hreflang="es">Español</a></li><li><a href="../../../fr/poradnik/import-i-eksport/" lang="fr" hreflang="fr">Français</a></li><li><a href="./" lang="uk" hreflang="uk" aria-current="true">Українська</a></li></ul></nav>
+</div>
+</footer>
+<script>
+(function () {
+  var d = document, w = window, rm = w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var el = d.querySelectorAll('.odslon'), gr = new Map(), h = d.querySelector('.herol'), u = h && h.querySelector('.urzadzenia');
+  var vis = false, cz = false, ost = -1, maks = 0, wh = 0, kt = 0;
+  var bar = d.querySelector('.postep i'), pk = d.querySelector('.pasek-cta'), kon = d.getElementById('pobierz');
+  el.forEach(function (e) { var n = gr.get(e.parentNode) || 0; gr.set(e.parentNode, n + 1); e.style.setProperty('--i', n % 5); });
+  function wym() {
+    wh = w.innerHeight; maks = d.documentElement.scrollHeight - wh;
+    kt = kon ? kon.getBoundingClientRect().top + w.scrollY : 0;
+  }
+  function akt() {
+    cz = false;
+    var y = w.scrollY;
+    if (bar && !rm) bar.style.transform = 'scaleX(' + (maks > 0 ? Math.min(1, y / maks) : 0) + ')';
+    if (u && vis && !rm) { var p = Math.min(Math.round(y), 600); if (p !== ost) { ost = p; u.style.setProperty('--p', p); } }
+    if (pk) pk.classList.toggle('widoczny', y > wh * 0.8 && !(kon && kt - y < wh));
+  }
+  if ('IntersectionObserver' in w) {
+    var io = new IntersectionObserver(function (l) {
+      l.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var t = e.target; t.classList.add('jest'); io.unobserve(t);
+        setTimeout(function () { t.style.setProperty('--i', 0); }, 1800);
+      });
+    }, { rootMargin: '0px 0px -6% 0px' });
+    el.forEach(function (e) { io.observe(e); });
+    if (h) new IntersectionObserver(function (l) { vis = l[0].isIntersecting; h.classList.toggle('vis', vis); akt(); }).observe(h);
+    var ln = d.querySelectorAll('.toc a[href^="#s"]');
+    if (ln.length) {
+      var sp = new IntersectionObserver(function (l) {
+        l.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          ln.forEach(function (a) {
+            var on = a.getAttribute('href') === '#' + e.target.id;
+            a.classList.toggle('akt', on);
+            if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+          });
+        });
+      }, { rootMargin: '-15% 0px -75% 0px' });
+      d.querySelectorAll('.tresc h2[id]').forEach(function (e) { sp.observe(e); });
+    }
+  } else { el.forEach(function (e) { e.classList.add('jest'); }); }
+  var jz = d.querySelector('details.jezyk');
+  if (jz) {
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && jz.open) { jz.open = false; jz.querySelector('summary').focus(); } });
+    d.addEventListener('click', function (e) { if (jz.open && !jz.contains(e.target)) jz.open = false; });
+  }
+  w.addEventListener('scroll', function () { if (!cz) { cz = true; requestAnimationFrame(akt); } }, { passive: true });
+  w.addEventListener('resize', function () { wym(); akt(); });
+  w.addEventListener('load', function () { wym(); akt(); });
+  wym(); akt();
+  var kr = d.querySelectorAll('.hist .krok'), st = d.querySelectorAll('.stage-i'), kp = d.querySelectorAll('.kropki li');
+  if (kr.length && 'IntersectionObserver' in w) {
+    var us = function (i) {
+      kr.forEach(function (k, j) { k.classList.toggle('akt', i === j); });
+      st.forEach(function (x, j) { x.classList.toggle('on', i === j); });
+      kp.forEach(function (x, j) { x.classList.toggle('on', i === j); });
+    };
+    us(0);
+    var so = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) us(Number(e.target.getAttribute('data-i'))); });
+    }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+    kr.forEach(function (k) { so.observe(k); });
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+_zrodlo/obrazy_surowe/
+_zrodlo/__pycache__/
+.DS_Store
+**/.DS_Store
+_zrodlo/propozycje/
+
+# Generator i instrukcja zostają tylko na dysku autora (repozytorium publiczne = tylko gotowa strona)
+_zrodlo/
+README.md

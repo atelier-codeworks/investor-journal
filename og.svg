@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#F6F3EC"/>
+<g fill="none" stroke="#E0DACC" stroke-width="1.5">
+<path d="M0 480H1200M120 0V630M1080 0V630M0 150H1200"/>
+</g>
+<g transform="translate(120 170) scale(3.4)" fill="none" stroke="#7B4E1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 31 32 12l22 19"/><path d="M16 29v22h32V29"/><rect x="28" y="36" width="8" height="15" rx="1.5" fill="#9E4326" stroke="none"/>
+</g>
+<text x="380" y="300" font-family="Georgia, serif" font-size="88" font-weight="700" fill="#1F1C17">Dziennik inwestora</text>
+<text x="384" y="370" font-family="Helvetica, Arial, sans-serif" font-size="36" fill="#5A554C">iPhone · iPad · Mac</text>
+</svg>
