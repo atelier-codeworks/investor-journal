@@ -468,6 +468,9 @@ a.cta:hover { transform: translateY(-1px); text-decoration: none; }
 .p-punkty p { margin: 0; color: var(--pom); font-size: 0.97rem; }
 .tarcza { display: grid; place-items: center; min-height: 16rem; }
 .tarcza svg { width: min(100%, 22rem); height: auto; }
+.prywatnosc-tekst > p.p-dok { margin: 1.4rem 0 0; font-size: .8rem; line-height: 1.4; color: var(--pom); opacity: .75; }
+.p-dok a { color: inherit; text-decoration: underline; text-decoration-color: rgb(255 255 255 / .25); text-underline-offset: .2em; font-weight: 400; }
+.p-dok a:hover, .p-dok a:focus-visible { opacity: 1; text-decoration-color: currentColor; }
 @media (min-width: 56rem) { .prywatnosc-karta { grid-template-columns: 1.15fr 0.85fr; align-items: center; gap: 3rem; } }
 
 /* Cennik */
