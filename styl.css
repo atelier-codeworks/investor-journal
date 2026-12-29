@@ -848,3 +848,5 @@ html.strona-pl #problem::after, html.strona-pl #funkcje::after, html.strona-pl #
     html.poradnik-pl .wstep-blok.rys::after { width: 8.5rem; height: 8.5rem; }
 }
 @media print { html.strona-pl .sekcja::after, html.poradnik-pl .wstep-blok.rys::after { display: none !important; } }
+
+.data-akt{margin:.7rem 0 0;font-size:.9rem;color:var(--pom)}
